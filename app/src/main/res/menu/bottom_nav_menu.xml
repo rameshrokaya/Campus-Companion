@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/title_home" />
+
+    <item
+        android:id="@+id/navigation_courses"
+        android:icon="@drawable/ic_courses"
+        android:title="@string/title_courses" />
+
+    <item
+        android:id="@+id/navigation_assignments"
+        android:icon="@drawable/ic_assignments"
+        android:title="@string/title_assignments" />
+
+    <item
+        android:id="@+id/navigation_planner"
+        android:icon="@drawable/ic_planner"
+        android:title="@string/title_planner" />
+</menu>

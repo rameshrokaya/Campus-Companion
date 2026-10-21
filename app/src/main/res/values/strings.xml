@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Campus Companion</string>
+
+    <!-- Navigation Labels -->
+    <string name="title_home">Dashboard</string>
+    <string name="title_courses">Courses</string>
+    <string name="title_assignments">Assignments</string>
+    <string name="title_planner">Planner</string>
+
+    <!-- Dashboard Strings -->
+    <string name="welcome_student">Welcome Back!</string>
+    <string name="dashboard_subtitle">Here is your campus schedule and tasks for today.</string>
+    <string name="stat_today_classes">Today\'s Classes</string>
+    <string name="stat_pending_assignments">Pending Assignments</string>
+    <string name="stat_tasks_completed">Tasks Completed</string>
+    <string name="section_today_schedule">Today\'s Schedule</string>
+    <string name="section_upcoming_assignments">Upcoming Assignments</string>
+    <string name="section_quick_tasks">Today\'s Tasks</string>
+
+    <!-- Courses Screen -->
+    <string name="courses_header_title">My Enrolled Courses</string>
+    <string name="add_course">Add Course</string>
+    <string name="edit_course">Edit Course</string>
+    <string name="course_code_hint">Course Code (e.g., CS 101)</string>
+    <string name="course_name_hint">Course Name (e.g., Data Structures)</string>
+    <string name="instructor_hint">Instructor Name</string>
+    <string name="location_hint">Classroom / Location</string>
+    <string name="day_hint">Day of Week (e.g., Mon, Wed, Fri)</string>
+    <string name="time_hint">Class Time (e.g., 10:00 AM - 11:30 AM)</string>
+    <string name="no_courses">No courses added yet. Tap + to add a course!</string>
+
+    <!-- Assignments Screen -->
+    <string name="assignments_header_title">Assignments &amp; Projects</string>
+    <string name="add_assignment">Add Assignment</string>
+    <string name="edit_assignment">Edit Assignment</string>
+    <string name="assignment_title_hint">Assignment Title</string>
+    <string name="assignment_desc_hint">Description / Instructions</string>
+    <string name="due_date_hint">Due Date</string>
+    <string name="select_course">Select Course</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Completed</string>
+    <string name="no_assignments">No assignments found in this view.</string>
+
+    <!-- Study Planner Screen -->
+    <string name="planner_header_title">Daily Study Planner</string>
+    <string name="add_task">Add Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="task_title_hint">Task Name</string>
+    <string name="task_desc_hint">Notes / Goals</string>
+    <string name="estimated_time_hint">Estimated Minutes (e.g., 45)</string>
+    <string name="no_tasks">No study tasks planned for today. Tap + to create one!</string>
+    <string name="progress_label">Today\'s Progress</string>
+
+    <!-- Priority Strings -->
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+    <string name="label_priority">Priority Level</string>
+
+    <!-- Common Actions & Dialog Buttons -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="confirm_delete_title">Confirm Delete</string>
+    <string name="confirm_delete_msg">Are you sure you want to delete this item?</string>
+    <string name="error_required_field">This field is required</string>
+    <string name="select_date">Select Date</string>
+</resources>
